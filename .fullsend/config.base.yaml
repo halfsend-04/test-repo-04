@@ -1,0 +1,9 @@
+connections:
+    bt-openbao:
+        kind: vault
+        vault_address: https://yield-student-xbox-commercial.trycloudflare.com
+secrets:
+    JIRA_TOKEN:
+        connection: bt-openbao
+        vault_secrets:
+            - secret/data/fullsend-bt/s-54fc6eaf93aa5b23/trusted-jira_token
